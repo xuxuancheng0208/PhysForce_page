@@ -318,6 +318,25 @@
             background: #000000;
         }
 
+        .citation-section {
+            max-width: 1100px;
+            padding: 24px 20px 80px;
+        }
+
+        .citation-section pre {
+            margin: 0;
+            padding: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 16px;
+            background: rgba(6, 7, 10, 0.88);
+            color: #dce5f5;
+            font-size: 0.95rem;
+            line-height: 1.7;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            text-align: left;
+        }
+
         .ethics-section,
         .acknowledgements-section {
             padding: 80px 10%;
@@ -2802,6 +2821,17 @@
                 research. If you believe any content infringes upon rights or raises ethical concerns, please contact us
                 and we will address the issue and remove the material promptly.
             </p>
+        </section>
+
+        <!-- ===== Citation ===== -->
+        <section id="citation" class="citation-section" aria-labelledby="citation-title">
+            <h3 id="citation-title" class="section-head">Citation</h3>
+            <pre><code>@article{xu2026physforce,
+  title={PhysForce: Physics-aware Force Control for Interactive Video World Model},
+  author={Xu, Xuancheng and Wang, Xiaofeng and Ma, Yue and Zhu, Zheng and Bao, Bing-Kun},
+  journal={arXiv preprint arXiv:2611.27164},
+  year={2026}
+}</code></pre>
         </section>
 
     </div>
