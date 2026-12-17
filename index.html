@@ -193,6 +193,45 @@
             background-color: #fff;
         }
 
+        .project-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin: 0 auto 36px;
+        }
+
+        .project-links .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            min-width: 150px;
+            padding: 14px 22px;
+            margin: 0;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.07);
+            backdrop-filter: blur(6px);
+            color: #fff;
+            font-weight: 500;
+            transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+        }
+
+        .project-links .button:hover,
+        .project-links .button:focus-visible {
+            background: rgba(102, 146, 241, 0.2);
+            border-color: #6692f1;
+            color: #fff;
+            text-decoration: none;
+            transform: translateY(-3px);
+        }
+
+        .project-links .button:focus-visible {
+            outline: 2px solid #a9c4ff;
+            outline-offset: 4px;
+        }
+
         h2 {
             font-size: 2.5em;
             color: rgb(255, 255, 255);
@@ -1842,18 +1881,29 @@
                 <div class="authors" aria-label="Authors">
                     <span class="author-block">Xuancheng Xu<sup>1</sup></span>
                     <span class="author-block">Xiaofeng Wang<sup>2</sup></span>
-                    <span class="author-block">Yue Ma<sup>3</sup></span>
-                    <span class="author-block">Zheng Zhu<sup>4</sup></span>
-                    <span class="author-block">Bing-Kun Bao<sup>5,&dagger;</sup></span>
+                    <span class="author-block">Yue Ma<sup>2</sup></span>
+                    <span class="author-block">Zheng Zhu<sup>3</sup></span>
+                    <span class="author-block">Bing-Kun Bao<sup>4,&dagger;</sup></span>
                 </div>
                 <div class="author-affiliation" aria-label="Affiliations">
                     <span class="affiliation-block"><sup>1</sup> Nanjing University of Posts and Telecommunications</span>
                     <span class="affiliation-block"><sup>2</sup> Tsinghua University</span>
-                    <span class="affiliation-block"><sup>3</sup> Hong Kong University of Science and Technology</span>
-                    <span class="affiliation-block"><sup>4</sup> GigaAI</span>
-                    <span class="affiliation-block"><sup>5</sup> Hefei University of Technology</span>
+                    <span class="affiliation-block"><sup>3</sup> GigaAI</span>
+                    <span class="affiliation-block"><sup>4</sup> Hefei University of Technology</span>
                 </div>
                 <p class="author-note"><sup>&dagger;</sup> Corresponding Author</p>
+
+                <nav class="project-links" aria-label="Project resources">
+                    <a class="button" href="https://arxiv.org/abs/2611.27164" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-file-lines" aria-hidden="true"></i><span>arXiv</span>
+                    </a>
+                    <a class="button" href="https://github.com/xuxuancheng0208/PhysForce" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i><span>Code</span>
+                    </a>
+                    <a class="button" href="https://huggingface.co/XuanchengXu/PhysForce-ckpt" target="_blank" rel="noopener noreferrer">
+                        <span aria-hidden="true">🤗</span><span>Hugging Face</span>
+                    </a>
+                </nav>
 
                 <h3 class="hero-demo-title">Demo Video</h3>
                 <div class="hero-demo">
