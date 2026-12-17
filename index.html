@@ -11,7 +11,7 @@
     <title>PhysForce: Physics-aware Force Control for Interactive Video World Model</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./assets/index.css">
     <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.2/css/bootstrap.min.css'>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -263,6 +263,40 @@
             background-clip: text;
             -webkit-text-fill-color: transparent;
             color: transparent;
+        }
+
+        #intro .conference-title {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin: 24px 0 32px;
+            font-size: clamp(2.5rem, 8vw, 4.2rem);
+            line-height: 1.15;
+        }
+
+        .conference-logo {
+            display: block;
+            width: 166px;
+            height: auto;
+            padding: 12px 14px;
+            border-radius: 12px;
+            background: #f7fafc;
+            box-shadow: 0 8px 26px rgba(0, 0, 0, 0.22);
+        }
+
+        .conference-name {
+            font-family: 'Montserrat', 'Roboto', sans-serif;
+            font-weight: 800;
+            letter-spacing: -0.045em;
+            background: linear-gradient(110deg, #d4ec30 0%, #71da72 45%, #58c9ed 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+            text-shadow: none;
+            filter: drop-shadow(0 0 16px rgba(88, 201, 237, 0.18));
         }
 
         .title-art3 {
@@ -1893,7 +1927,10 @@
                 </div>
                 <p class="author-note"><sup>&dagger;</sup> Corresponding Authors</p>
 
-                <h2 class="brand-title"><span class="title-art2">ICLR 2027</span></h2>
+                <h2 class="conference-title">
+                    <img class="conference-logo" src="./assets/ICLR-logo.svg" alt="ICLR logo">
+                    <span class="conference-name">ICLR 2027</span>
+                </h2>
 
                 <nav class="project-links" aria-label="Project resources">
                     <a class="button" href="https://arxiv.org/abs/2611.27164" target="_blank" rel="noopener noreferrer">
